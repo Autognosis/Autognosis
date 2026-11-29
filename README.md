@@ -1,5 +1,8 @@
 ## Hi there 👋
+- 🔭 I’m currently ready for any work！
 
+## 你好
+- 🔭 我现在欢迎任何雇佣工作！
 <!--
 **githubwzb/githubwzb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
